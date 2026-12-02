@@ -1,0 +1,3 @@
+# Performance and integration
+
+Selected initial preload: 2 file(s), 22812 bytes. Import font-system.css beside its fonts directory and apply the generated uizze-font-* role classes to preserve real weights, axes and OpenType features. Tailwind family aliases alone do not apply role presets. Add preload links only for generated.webFonts entries marked preload, resolving their font paths against your deployed assets; importing CSS does not emit preload links. Additional styles and scripts load on demand by unicode range. Every face uses font-display: swap; measure swap CLS against real copy and keep it at or below 0.02.

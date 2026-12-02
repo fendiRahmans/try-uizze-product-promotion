@@ -1,0 +1,67 @@
+/* Generated UIZZE integration; see LICENSE.txt and SOURCE_PROVENANCE.json. */
+@font-face {
+  font-family: "Trispace";
+  src: url("./fonts/trispace-technical-variable-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 800;
+  font-stretch: 75% 125%;
+  font-display: swap;
+  unicode-range: U+0-24F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-214F, U+2190-21FF, U+25A0-25FF, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Trispace";
+  src: url("./fonts/trispace-technical-variable-preload.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 430;
+  font-stretch: 100.0%;
+  font-display: swap;
+  unicode-range: U+0-17F, U+2000-206F, U+20A0-20BF;
+}
+
+:root {
+  --font-ui: "Trispace", "Arial Narrow", "Segoe UI", Arial, sans-serif;
+  --font-display: "Trispace", "Arial Narrow", "Segoe UI", Arial, sans-serif;
+  --font-code: "Trispace", SFMono-Regular, "Cascadia Mono", monospace;
+  --font-numeric: "Trispace", "Arial Narrow", "Segoe UI", Arial, sans-serif;
+}
+
+.uizze-font-ui {
+  font-family: var(--font-ui);
+  font-weight: 430;
+  font-stretch: 100%;
+  font-variation-settings: "wdth" 100;
+  font-feature-settings: normal;
+  line-height: 1.46;
+  font-synthesis: none;
+}
+
+.uizze-font-display {
+  font-family: var(--font-display);
+  font-weight: 650;
+  font-stretch: 90%;
+  font-variation-settings: "wdth" 90;
+  font-feature-settings: normal;
+  line-height: 1.02;
+  font-synthesis: none;
+}
+
+.uizze-font-code {
+  font-family: var(--font-code);
+  font-weight: 410;
+  font-stretch: 100%;
+  font-variation-settings: "wdth" 100;
+  font-feature-settings: normal;
+  line-height: 1.5;
+  font-synthesis: none;
+}
+
+.uizze-font-numeric {
+  font-family: var(--font-numeric);
+  font-weight: 540;
+  font-stretch: 95%;
+  font-variation-settings: "wdth" 95;
+  font-feature-settings: "tnum" 1;
+  line-height: 1.5;
+  font-synthesis: none;
+}

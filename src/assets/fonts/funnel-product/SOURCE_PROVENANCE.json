@@ -1,0 +1,121 @@
+{
+  "commit": "7ff85c87f93ea6cca5f41c69f2e4edcb90240f26",
+  "derivatives": [
+    {
+      "bytes": 19280,
+      "path": "web-kit/fonts/funnel-product-display-roman-latin.woff2",
+      "sha256": "177e47eb28d37803cbc879fe53092d27a5085deff7d4d7a4bdbdc71bff3fcb31"
+    },
+    {
+      "bytes": 11472,
+      "path": "web-kit/fonts/funnel-product-display-roman-preload.woff2",
+      "sha256": "6de41664ef90b9c22a1655e6389cbd32394ccf60b26c9b34e91566c879bdc3e4"
+    },
+    {
+      "bytes": 20800,
+      "path": "web-kit/fonts/funnel-product-sans-italic-latin.woff2",
+      "sha256": "8409e2c0122c7871d092c659b5b408f7d7b2cf76e5e5fdd4aba25f8a0070e968"
+    },
+    {
+      "bytes": 19040,
+      "path": "web-kit/fonts/funnel-product-sans-roman-latin.woff2",
+      "sha256": "6bd85300ff8f105632236e924c2f975fc8f81f005090a60cc2f5ede969d3f48f"
+    },
+    {
+      "bytes": 11340,
+      "path": "web-kit/fonts/funnel-product-sans-roman-preload.woff2",
+      "sha256": "0037027181151ca0de20987d93c3e3981f9a6a195ef43a7e34c6ba3c9e899e66"
+    },
+    {
+      "bytes": 53436,
+      "path": "ios-kit/fonts/display-roman.ttf",
+      "sha256": "b4151c9c4b7b07eb74320096b4ff4156cca8821f5adfab34af9fd9a2d6c1179d"
+    },
+    {
+      "bytes": 34440,
+      "path": "ios-kit/fonts/role-body.ttf",
+      "sha256": "97df2e699a6cac4bb0d3633a344ee0a873b4a623a09307f4dd4dd8b1158b6991"
+    },
+    {
+      "bytes": 34212,
+      "path": "ios-kit/fonts/role-display.ttf",
+      "sha256": "f6092e510747592a2eef0b544bad3f30b34f49e4fb1502d1bacc0fcd33e6c4e0"
+    },
+    {
+      "bytes": 34388,
+      "path": "ios-kit/fonts/role-numeric.ttf",
+      "sha256": "344f7c3ea3d7f7265bc62639ffc2cab912f4f8f8e0e3966718ff12712e9848f5"
+    },
+    {
+      "bytes": 34308,
+      "path": "ios-kit/fonts/role-ui.ttf",
+      "sha256": "3fbe5daa5c4237a7cdff0facb0c229f1dee0ee5aa089d214fd7639a937654542"
+    },
+    {
+      "bytes": 55044,
+      "path": "ios-kit/fonts/sans-italic.ttf",
+      "sha256": "bc8670ca582ceb02139c7d301b7bf0d87bccc56f16173583d8aa89829c98af0e"
+    },
+    {
+      "bytes": 53268,
+      "path": "ios-kit/fonts/sans-roman.ttf",
+      "sha256": "652c9834434bc01835c4e75a73d3c7e42ff2e4beb261cc851cb911e889af6a77"
+    }
+  ],
+  "license": {
+    "bytes": 4382,
+    "continuity": "perpetual_open_license",
+    "filename": "OFL.txt",
+    "grantor": "The Funnel Project Authors",
+    "reservedFontNames": [],
+    "sha256": "a32303f6ea3542927121212a9e4f3fe3548741e6d448d9dc6f29e97cf50102e6",
+    "spdx": "OFL-1.1",
+    "url": "https://raw.githubusercontent.com/google/fonts/7ff85c87f93ea6cca5f41c69f2e4edcb90240f26/ofl/funnelsans/OFL.txt"
+  },
+  "renameBasis": "Original upstream name.",
+  "repository": "https://github.com/google/fonts",
+  "schemaVersion": "uizze.font-provenance.v1",
+  "sources": [
+    {
+      "bytes": 53268,
+      "cssWeight": "300 800",
+      "distributedFamily": "Funnel Sans",
+      "family": "Funnel Sans",
+      "id": "sans-roman",
+      "postScriptName": "FunnelSans-Light",
+      "preload": true,
+      "sha256": "652c9834434bc01835c4e75a73d3c7e42ff2e4beb261cc851cb911e889af6a77",
+      "sourcePath": "ofl/funnelsans/FunnelSans[wght].ttf",
+      "style": "normal",
+      "url": "https://raw.githubusercontent.com/google/fonts/7ff85c87f93ea6cca5f41c69f2e4edcb90240f26/ofl/funnelsans/FunnelSans%5Bwght%5D.ttf"
+    },
+    {
+      "bytes": 55044,
+      "cssWeight": "300 800",
+      "distributedFamily": "Funnel Sans",
+      "family": "Funnel Sans",
+      "id": "sans-italic",
+      "postScriptName": "FunnelSans-LightItalic",
+      "preload": false,
+      "sha256": "bc8670ca582ceb02139c7d301b7bf0d87bccc56f16173583d8aa89829c98af0e",
+      "sourcePath": "ofl/funnelsans/FunnelSans-Italic[wght].ttf",
+      "style": "italic",
+      "url": "https://raw.githubusercontent.com/google/fonts/7ff85c87f93ea6cca5f41c69f2e4edcb90240f26/ofl/funnelsans/FunnelSans-Italic%5Bwght%5D.ttf"
+    },
+    {
+      "bytes": 53436,
+      "cssWeight": "300 800",
+      "distributedFamily": "Funnel Display",
+      "family": "Funnel Display",
+      "id": "display-roman",
+      "postScriptName": "FunnelDisplay-Light",
+      "preload": true,
+      "sha256": "b4151c9c4b7b07eb74320096b4ff4156cca8821f5adfab34af9fd9a2d6c1179d",
+      "sourcePath": "ofl/funneldisplay/FunnelDisplay[wght].ttf",
+      "style": "normal",
+      "url": "https://raw.githubusercontent.com/google/fonts/7ff85c87f93ea6cca5f41c69f2e4edcb90240f26/ofl/funneldisplay/FunnelDisplay%5Bwght%5D.ttf"
+    }
+  ],
+  "systemId": "funnel-product",
+  "version": "1.0.1"
+}

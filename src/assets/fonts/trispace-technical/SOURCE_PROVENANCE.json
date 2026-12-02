@@ -1,0 +1,71 @@
+{
+  "commit": "7ff85c87f93ea6cca5f41c69f2e4edcb90240f26",
+  "derivatives": [
+    {
+      "bytes": 111060,
+      "path": "web-kit/fonts/trispace-technical-variable-latin.woff2",
+      "sha256": "5ecb9451827b9575c2d0528b3e7d3c57338bd65219ca305bcf8239916b73992c"
+    },
+    {
+      "bytes": 20704,
+      "path": "web-kit/fonts/trispace-technical-variable-preload.woff2",
+      "sha256": "4cca1a307c3c975839df19791503389c919ccdf93a466a7a7063164680cdf2a2"
+    },
+    {
+      "bytes": 92020,
+      "path": "ios-kit/fonts/role-code.ttf",
+      "sha256": "68ead29df6d5672757c4e342bbe68cad7e3b7daf010b724281e3b2cf257fd273"
+    },
+    {
+      "bytes": 92240,
+      "path": "ios-kit/fonts/role-display.ttf",
+      "sha256": "07e245b422e543752d4f6e301d18b058bc5db0c014f122593ee9136f603d2e04"
+    },
+    {
+      "bytes": 92192,
+      "path": "ios-kit/fonts/role-numeric.ttf",
+      "sha256": "e21b02f89476711e50753c54bd3d058c1261e3e8bcb9ca2a6b999711f3b56381"
+    },
+    {
+      "bytes": 92020,
+      "path": "ios-kit/fonts/role-ui.ttf",
+      "sha256": "04967ad8f1a3f2de765f1160ba0c6f460270e77ae97943a7bc04af650e11907a"
+    },
+    {
+      "bytes": 303532,
+      "path": "ios-kit/fonts/variable.ttf",
+      "sha256": "4021d8d7abd42907c64f0bf192446ad9f869320563f8c71a526993830e405464"
+    }
+  ],
+  "license": {
+    "bytes": 4394,
+    "continuity": "perpetual_open_license",
+    "filename": "OFL.txt",
+    "grantor": "The Trispace Project Authors",
+    "reservedFontNames": [],
+    "sha256": "50fc74eff3191af1c918c047600d1e7f15324eb13f7c7c1cbbe43949bb261536",
+    "spdx": "OFL-1.1",
+    "url": "https://raw.githubusercontent.com/google/fonts/7ff85c87f93ea6cca5f41c69f2e4edcb90240f26/ofl/trispace/OFL.txt"
+  },
+  "renameBasis": "Original upstream name.",
+  "repository": "https://github.com/google/fonts",
+  "schemaVersion": "uizze.font-provenance.v1",
+  "sources": [
+    {
+      "bytes": 303532,
+      "cssStretch": "75% 125%",
+      "cssWeight": "100 800",
+      "distributedFamily": "Trispace",
+      "family": "Trispace",
+      "id": "variable",
+      "postScriptName": "Trispace-Thin",
+      "preload": true,
+      "sha256": "4021d8d7abd42907c64f0bf192446ad9f869320563f8c71a526993830e405464",
+      "sourcePath": "ofl/trispace/Trispace[wdth,wght].ttf",
+      "style": "normal",
+      "url": "https://raw.githubusercontent.com/google/fonts/7ff85c87f93ea6cca5f41c69f2e4edcb90240f26/ofl/trispace/Trispace%5Bwdth%2Cwght%5D.ttf"
+    }
+  ],
+  "systemId": "trispace-technical",
+  "version": "1.0.1"
+}

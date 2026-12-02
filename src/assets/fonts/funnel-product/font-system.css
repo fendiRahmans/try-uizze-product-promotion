@@ -1,0 +1,92 @@
+/* Generated UIZZE integration; see LICENSE.txt and SOURCE_PROVENANCE.json. */
+@font-face {
+  font-family: "Funnel Sans";
+  src: url("./fonts/funnel-product-sans-roman-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  unicode-range: U+0-24F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-214F, U+2190-21FF, U+25A0-25FF, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Funnel Sans";
+  src: url("./fonts/funnel-product-sans-roman-preload.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 450;
+  font-display: swap;
+  unicode-range: U+0-17F, U+2000-206F, U+20A0-20BF;
+}
+
+@font-face {
+  font-family: "Funnel Sans";
+  src: url("./fonts/funnel-product-sans-italic-latin.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 300 800;
+  font-display: swap;
+  unicode-range: U+0-24F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-214F, U+2190-21FF, U+25A0-25FF, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Funnel Display";
+  src: url("./fonts/funnel-product-display-roman-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  unicode-range: U+0-24F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-214F, U+2190-21FF, U+25A0-25FF, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Funnel Display";
+  src: url("./fonts/funnel-product-display-roman-preload.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  unicode-range: U+0-17F, U+2000-206F, U+20A0-20BF;
+}
+
+:root {
+  --font-ui: "Funnel Sans", "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Funnel Sans", "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Funnel Display", "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-numeric: "Funnel Sans", "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+.uizze-font-ui {
+  font-family: var(--font-ui);
+  font-weight: 450;
+  font-stretch: 100%;
+  font-variation-settings: normal;
+  font-feature-settings: normal;
+  line-height: 1.4;
+  font-synthesis: none;
+}
+
+.uizze-font-body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-stretch: 100%;
+  font-variation-settings: normal;
+  font-feature-settings: normal;
+  line-height: 1.55;
+  font-synthesis: none;
+}
+
+.uizze-font-display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-stretch: 100%;
+  font-variation-settings: normal;
+  font-feature-settings: normal;
+  line-height: 0.98;
+  font-synthesis: none;
+}
+
+.uizze-font-numeric {
+  font-family: var(--font-numeric);
+  font-weight: 550;
+  font-stretch: 100%;
+  font-variation-settings: normal;
+  font-feature-settings: "tnum" 1;
+  line-height: 1.5;
+  font-synthesis: none;
+}
